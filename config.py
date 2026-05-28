@@ -1,6 +1,6 @@
 db_config = {
     "host": "localhost",
     "user":"root",
-    "password":"sree25",
+    "password":"abcd123",
     "database":"medical_shop"
 }
