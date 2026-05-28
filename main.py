@@ -1,7 +1,3 @@
-# main.py
-# This is the MAIN file of the entire project
-# It shows the main menu with buttons to open each module
-# This is the file you will run every day to start the application
 
 import tkinter as tk
 from tkinter import messagebox
