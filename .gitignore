@@ -1,3 +1,16 @@
-config.py
+# Ignore Python cache
 __pycache__/
 *.pyc
+*.pyo
+
+# NEVER upload config - contains password!
+config.py
+
+# Ignore Power BI file
+*.pbix
+
+# Ignore test file
+test.py
+
+# Ignore VS Code settings
+.vscode/
